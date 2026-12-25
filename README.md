@@ -15,13 +15,6 @@ Open `index.html` in a browser. No build tools or dependencies are required.
 5. Select `main` and `/ (root)`, then save.
 6. GitHub Pages will publish the site at `https://ajkumarnath.github.io/`.
 
-## Before publishing
-
-- Add a public email address to the email link in the Contact section, or remove that link.
-- Review all profile and project details.
-- The Nothing Guard banner and screenshot images are loaded from the public Nothing Guard showcase repository. They are not copied into this package.
-- Nothing Guard source code and security-sensitive implementation details are not included.
-
 ## Files
 
 - `index.html` — page content and structure
