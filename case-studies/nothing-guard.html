@@ -78,7 +78,7 @@
             <article class="case-tile"><h3>Charging Guard</h3><p>Alerts and safeguards associated with unexpected charging disconnection.</p></article>
             <article class="case-tile"><h3>Intruder Selfie</h3><p>A user-configured security feature involving local capture when enabled.</p></article>
             <article class="case-tile"><h3>Safe Zone</h3><p>Location-aware protection behaviour for user-defined trusted environments.</p></article>
-            <article class="case-tile"><h3>Remote SMS Control</h3><p>Remote commands from authorised trusted numbers using ordinary SMS text messages.</p></article>
+            <article class="case-tile"><h3>Remote SMS Control</h3><p>When armed, remote-command handling can inspect ordinary SMS and, when Notification Listener access is enabled, matching text in messaging-app notifications. The notification-based path may include RCS or other messaging notifications, depending on the app and notification content. See the Privacy Policy and Permission Disclosures for details.</p></article>
             <article class="case-tile"><h3>Status at a glance</h3><p>App and home-screen widgets intended to communicate protection status.</p></article>
           </div>
         </div>
@@ -99,7 +99,7 @@
         <div class="case-kicker">04 / ENGINEERING REALITIES</div>
         <div><h2>Android compatibility is part of the product.</h2>
           <p>Device-protection behaviour depends on Android version, hardware, manufacturer-specific restrictions, system permissions and device state. Features may be unavailable or behave differently when access is denied, revoked or restricted.</p>
-          <p>The public documentation describes the current remote-control limitation precisely: Remote SMS Control uses ordinary SMS. RCS chats and other internet-based messaging formats are not supported by the documented implementation.</p>
+          <p>Remote-command handling is not limited to reading ordinary SMS. When Remote SMS Control is armed and Notification Listener access is enabled, Nothing Guard can inspect notification title and message text from messaging apps for matching command content. The app may resolve a contact name to a phone number, check trusted-contact rules and pass a matching command to the remote-command handler. Depending on the messaging app and what it exposes in notifications, this can include RCS or other messaging notifications. Notification access therefore has privacy implications beyond the SMS permission alone. Review the <a href="../privacy-policy.html">Privacy Policy</a> and <a href="https://github.com/ajkumarnath/Nothing-Guard/blob/main/PERMISSION_DISCLOSURES.md" target="_blank" rel="noopener noreferrer">Permission Disclosures</a> before enabling the feature.</p>
           <div class="case-note">Version 3.4.42, version code 83, is a Community Testing pre-release. It is not a production release. No guarantee of theft prevention, unauthorised-access prevention or device recovery is made.</div>
         </div>
       </section>
@@ -113,6 +113,8 @@
             <a class="text-link" href="https://github.com/ajkumarnath/Nothing-Guard/releases/tag/v3.4.42" target="_blank" rel="noopener noreferrer">View release notes ↗</a>
             <a class="button secondary" href="https://github.com/ajkumarnath/Nothing-Guard" target="_blank" rel="noopener noreferrer">View public project showcase ↗</a>
             <a class="text-link" href="https://github.com/ajkumarnath/Nothing-Guard/blob/main/DISCLAIMER.md" target="_blank" rel="noopener noreferrer">Read full product disclaimer ↗</a>
+            <a class="text-link" href="../privacy-policy.html">Read Nothing Guard Privacy Policy ↗</a>
+            <a class="text-link" href="https://github.com/ajkumarnath/Nothing-Guard/blob/main/PERMISSION_DISCLOSURES.md" target="_blank" rel="noopener noreferrer">Read Permission Disclosures ↗</a>
           </div>
         </div>
       </section>
