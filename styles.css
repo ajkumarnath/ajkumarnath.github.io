@@ -37,3 +37,34 @@
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+
+/* Case studies: shared editorial layout, retaining the portfolio visual system */
+.case-link{display:inline-block;margin-top:14px;color:#c9f36a}
+.case-hero{padding:86px 0 70px;border-bottom:1px solid #2b2c30}
+.case-hero .eyebrow{margin-bottom:22px}
+.case-hero h1{font-size:clamp(44px,7vw,82px);line-height:1.05;letter-spacing:-.075em;margin:0 0 22px}
+.case-lede{max-width:790px;color:#b6b7b7;font-size:18px;line-height:1.7}
+.case-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.case-meta span{border:1px solid #3a3d40;padding:7px 10px;color:#c1c3c2;font:9px "DM Mono",monospace;letter-spacing:.1em}
+.case-section{display:grid;grid-template-columns:190px 1fr;gap:30px;padding:66px 0;border-bottom:1px solid #2b2c30}
+.case-section h2{font-size:clamp(28px,4vw,42px);line-height:1.15;letter-spacing:-.06em;margin:0 0 18px}
+.case-section p,.case-section li{color:#aeb0b0;font-size:14px;max-width:780px}
+.case-section ul{padding-left:20px}
+.case-section li{padding:5px 0}
+.case-kicker{font:10px "DM Mono",monospace;letter-spacing:.13em;color:#c9f36a;padding-top:8px}
+.case-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.case-tile{border:1px solid #34373a;background:#17191b;padding:20px}
+.case-tile h3{font-size:16px;margin:0 0 8px}
+.case-tile p{font-size:12px;margin:0}
+.case-note{border-left:2px solid #c9f36a;padding:14px 18px;background:#17191b;color:#aeb0b0;font-size:12px;margin-top:24px}
+.case-cta{padding:72px 0}
+.case-cta h2{font-size:clamp(32px,5vw,52px);letter-spacing:-.06em;margin:0 0 16px}
+.case-cta p{color:#aeb0b0;max-width:650px}
+.case-back{display:inline-block;margin-top:18px;color:#c9f36a;text-decoration:none;font-size:12px}
+@media(max-width:800px){
+  .case-hero{padding:60px 0 48px}
+  .case-section{grid-template-columns:1fr;gap:14px;padding:48px 0}
+  .case-grid{grid-template-columns:1fr}
+  .case-lede{font-size:16px}
+}
